@@ -3,7 +3,7 @@ marp: true
 theme: default
 size: 16:9
 paginate: true
-header: "Solicode N3 - Projet : Billetterie d'événements"
+header: "Solicode N3 - Billetterie d'événements"
 footer: "Encadrant : ES-SARRAJ Fouad | Solicode Tanger"
 ---
 
@@ -18,76 +18,58 @@ footer: "Encadrant : ES-SARRAJ Fouad | Solicode Tanger"
   <img class="logo solicode" src="./images/solicode.png" alt="Solicode logo" style="object-fit: contain;">
 </div>
 
-# Vision Produit et User Stories
+# Vision Produit
+# et User Stories
 
-## Projet Technique : Billetterie d'événements
+## Billetterie d'événements
 
-- **Apprenant :** Oussama Ech-charef
-- **Encadrant :** ES-SARRAJ Fouad
+**Apprenant :** Oussama Ech-charef
+
+**Encadrant :** ES-SARRAJ Fouad
 
 ---
 
 # 1. Introduction
 
-## Pourquoi définir les besoins ?
+## Notre projet
 
-Avant de commencer le développement, il faut comprendre les besoins des utilisateurs.
+Une plateforme web pour les événements.
 
-Dans une démarche Agile, nous utilisons plusieurs outils pour préparer notre projet :
+**Elle permet de :**
 
-- **Vision Produit :** définir l'objectif du projet.
-- **Personas :** identifier les utilisateurs.
-- **User Stories :** décrire leurs besoins.
-- **Critères d'acceptation :** vérifier les fonctionnalités.
-- **MVP :** choisir les fonctionnalités essentielles.
-
-**Objectif :** développer une application qui répond aux besoins des utilisateurs.
+- Gérer les événements.
+- Découvrir les événements.
+- Voir les détails.
 
 ---
 
 # 2. Vision Produit
 
-## Définition
+## Notre objectif
 
-La Vision Produit décrit l'objectif principal d'une application et la valeur qu'elle apporte aux utilisateurs.
+Créer une plateforme simple pour deux utilisateurs :
 
-## Notre vision – Billetterie d'événements
+**Organisateur**
+- Publier et gérer ses événements.
 
-Créer une plateforme web qui permet :
-
-- Aux organisateurs de publier et gérer leurs événements.
-- Aux visiteurs de découvrir les événements et consulter leurs informations.
-
-## Valeur apportée
-
-- **Organisateurs :** faciliter la gestion des événements.
-- **Visiteurs :** faciliter la découverte des événements.
+**Visiteur**
+- Découvrir les événements.
 
 ---
 
-# 3. Personas cibles
+# 3. Personas
 
-## Qui sont nos utilisateurs ?
+## Nos utilisateurs
 
-Un Persona est un profil fictif qui représente un utilisateur cible.
+### Yassine – Organisateur
+- 29 ans.
+- Il veut gérer ses événements.
+- Il cherche une plateforme simple.
 
-### Persona 1 – Yassine
-
-**Organisateur**
-
-- Âge : 29 ans
-- Objectif : publier et gérer ses événements.
-- Besoins : ajouter, modifier et supprimer des événements.
-- Contrainte : il cherche une plateforme simple et rapide.
-
-### Persona 2 – Salma
-
-**Visiteur**
-
-- Âge : 22 ans
-- Objectif : découvrir les événements disponibles.
-- Besoins : consulter les événements et leurs détails.
-- Contrainte : elle souhaite accéder rapidement aux informations depuis son téléphone.
+### Salma – Visiteur
+- 22 ans.
+- Elle veut découvrir des événements.
+- Elle utilise son téléphone.
 
 ---
 
@@ -95,131 +77,110 @@ Un Persona est un profil fictif qui représente un utilisateur cible.
 
 ## US-01 : Ajouter un événement
 
-**En tant qu'organisateur, je veux ajouter un événement afin de le présenter aux visiteurs.**
+En tant qu'organisateur, je veux ajouter un événement afin de le présenter aux visiteurs.
 
-**Critères d'acceptation :**
+**Critères :**
+- Ajouter les informations de l'événement.
+- Remplir les champs obligatoires.
+- Le prix est positif ou égal à zéro.
+- Enregistrer l'événement.
 
-- Le formulaire contient le titre, la description, la date, l'heure, le lieu, le prix, le nombre de places et la catégorie.
-- Les champs obligatoires doivent être remplis.
-- Le prix doit être positif ou égal à zéro.
-- L'événement est enregistré dans la base de données avec son organisateur.
+---
 
-## US-02 : Gérer ses événements
+# 4. User Stories – Organisateur
 
-**En tant qu'organisateur, je veux consulter, modifier et supprimer mes événements afin de garder mes informations à jour.**
+## US-02 : Gérer mes événements
 
-**Critères d'acceptation :**
+En tant qu'organisateur, je veux gérer mes événements.
 
-- L'organisateur peut consulter la liste de ses événements.
-- Il peut modifier les informations d'un événement.
-- Les modifications sont enregistrées.
-- Le système demande une confirmation avant la suppression.
+**Critères :**
+- Consulter la liste.
+- Modifier les informations.
+- Enregistrer les modifications.
+- Confirmer la suppression.
 
 ---
 
 # 5. User Stories – Visiteur
 
-## US-03 : Afficher les événements
+## US-03 : Voir les événements
 
-**En tant que visiteur, je veux afficher la liste des événements publiés afin de découvrir les événements disponibles.**
+En tant que visiteur, je veux voir les événements publiés.
 
-**Critères d'acceptation :**
+**Critères :**
+- Voir le titre, la date, le lieu et le prix.
+- Afficher seulement les événements publiés.
+- Afficher un message si la liste est vide.
 
-- La plateforme affiche uniquement les événements avec le statut « publish ».
-- Chaque événement affiche son titre, sa date, son lieu et son prix.
-- Un message s'affiche si aucun événement n'est disponible.
+---
 
-## US-04 : Consulter les détails
+# 5. User Stories – Visiteur
 
-**En tant que visiteur, je veux consulter les détails d'un événement afin d'obtenir toutes les informations avant de participer.**
+## US-04 : Voir les détails
 
-**Critères d'acceptation :**
+En tant que visiteur, je veux consulter les détails d'un événement.
 
-- Le visiteur peut sélectionner un événement depuis la liste.
-- La page affiche le titre, la description, la date, l'heure, le lieu et le prix.
-- Les informations correspondent à l'événement sélectionné.
+**Critères :**
+- Voir la description.
+- Voir la date et l'heure.
+- Voir le lieu et le prix.
 
 ---
 
 # 6. Critères d'acceptation
 
-## Comment valider une User Story ?
+## Vérifier les fonctionnalités
 
-Les critères d'acceptation sont des conditions qui permettent de vérifier si une fonctionnalité fonctionne correctement.
+Les critères permettent de vérifier si une fonction marche bien.
 
-Ils doivent être :
+**Exemple : Ajouter un événement**
 
-- **Clairs :** faciles à comprendre.
-- **Précis :** sans ambiguïté.
-- **Mesurables :** avec des résultats identifiables.
-- **Testables :** vérifiables avec des tests.
-
-## Exemple – Ajouter un événement
-
-| Test | Résultat attendu |
+| Test | Résultat |
 |---|---|
-| Formulaire valide | L'événement est enregistré. |
-| Titre manquant | Un message d'erreur s'affiche. |
-| Prix négatif | Le système refuse le formulaire. |
-
-**Résultat :** nous pouvons vérifier si la User Story respecte les besoins définis.
+| Formulaire complet | Événement enregistré |
+| Titre vide | Message d'erreur |
+| Prix négatif | Formulaire refusé |
 
 ---
 
-# 7. MVP – Minimum Viable Product
+# 7. MVP
 
-## Première version de notre application
+## Première version
 
-Le MVP est une première version qui contient uniquement les fonctionnalités essentielles.
-
-### Fonctionnalités incluses dans le MVP
+Le MVP contient les fonctions essentielles :
 
 - Ajouter un événement.
-- Consulter ses événements.
-- Modifier un événement.
-- Supprimer un événement.
-- Afficher les événements publiés.
-- Consulter les détails d'un événement.
+- Gérer ses événements.
+- Voir les événements publiés.
+- Consulter les détails.
 
-### Fonctionnalités futures
+**Note :** un organisateur prédéfini utilise l'application.
+
+---
+
+# 8. Fonctionnalités futures
+
+## Les prochaines versions
 
 - Inscription et connexion.
 - Réservation des billets.
 - Paiement en ligne.
-- Génération des QR Codes.
+- QR Codes.
 - Notifications.
-
-**Remarque :** dans le MVP, un organisateur prédéfini utilise l'espace de gestion.
-
----
-
-# 8. Périmètre du produit
-
-## MVP et évolutions futures
-
-| MVP – Version 1 | Versions futures |
-|---|---|
-| Gestion des événements | Inscription et connexion |
-| Affichage des événements | Recherche avancée |
-| Consultation des détails | Réservation des billets |
-| Gestion des informations | Paiement en ligne |
-| Catégories des événements | QR Codes et notifications |
-
-**Notre priorité :** développer les fonctionnalités essentielles avant d'ajouter des fonctionnalités avancées.
 
 ---
 
 # 9. Conclusion
 
-Cette démarche nous permet de mieux préparer notre projet.
+## Résultat attendu
 
-- La **Vision Produit** définit notre objectif.
-- Les **Personas** représentent nos utilisateurs.
-- Les **User Stories** décrivent leurs besoins.
-- Les **Critères d'acceptation** vérifient les fonctionnalités.
-- Le **MVP** définit les priorités du développement.
+Notre plateforme aide :
 
-**Notre objectif :** créer une plateforme simple qui répond aux besoins des organisateurs et des visiteurs.
+**L'organisateur :** gérer ses événements.
+
+**Le visiteur :** découvrir les événements.
+
+**Notre objectif :** créer une application simple et utile.
 
 ---
 
@@ -227,4 +188,4 @@ Cette démarche nous permet de mieux préparer notre projet.
 
 # Merci pour votre attention !
 
-## Questions ?
+## Avez-vous des questions ?
