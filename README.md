@@ -1,77 +1,84 @@
 # Blog des Lauréats - Projet d'Imitation Niveau 3
 
 ## 1. Description du projet
-Le Blog des Lauréats est une application web conçue pour la communauté de Solicode Tanger.
-Les lauréats peuvent rédiger, publier et administrer leurs articles professionnels.
-Les apprenants actuels de Solicode peuvent consulter et lire ces retours d'expérience. L'application est déployée et accessible en ligne sur Internet.
+Le Blog des Lauréats est un site pour les anciens apprenants de Solicode Tanger. Ils peuvent écrire et publier leurs articles.
+Les apprenants de Solicode peuvent lire ces articles et découvrir des expériences professionnelles.
 
 ---
 
-## 2. Contexte et Objectifs
+## 2. Contexte et objectifs
 
 ### Contexte général
 - **Établissement** : Solicode Tanger.
-- **Promotion** :  2026/2027 DevCave.
+- **Promotion** : 2026/2027 DevCave.
 - **Formateur référent** : ES-SARRAJ Fouad.
 
-### Démarche pédagogique : Méthode par imitation
-Ce projet s'appuie sur la méthode par imitation pour guider l'apprenant pas à pas de A à Z :
-- **Tutoriels** : Guides complets détaillant les étapes et les résultats attendus.
-- **UA-Lab** : Laboratoires d'apprentissage guidés pour maîtriser les bases théoriques et pratiques.
-- **Lab** : Recherche autonome d'une solution technique validée par le formateur.
-- **Veille technologique** : Découverte et intégration de nouveaux outils ou composants.
-- **Tâches** : Actions pratiques d'ingénierie et d'organisation Scrum.
+### Méthode de travail
+L'apprenant avance avec des guides et des exercices :
+- **Tutoriels** : des guides avec des étapes simples.
+- **UA-Lab** : des exercices guidés par le formateur.
+- **Lab** : un exercice pour chercher une solution.
+- **Veille technologique** : découvrir de nouveaux outils.
+- **Tâches** : organiser le travail du projet.
 
-### Composants pédagogiques (Approche Par Compétences - APC)
-- **Domaine de compétence** : Regroupement thématique des compétences du référentiel.
-- **Unité d'apprentissage (UA)** :
-  - **UA-Tuto** : Unité basée sur des tutoriels pas-à-pas.
-  - **UA-Lab** : Unité pratique guidée par le formateur.
-  - **UA-tâche** : Unité regroupant les tâches récurrentes de gestion Scrum à chaque sprint.
-
----
-
-## 3. Stack technique et Architecture
-- **Framework Backend** : Laravel 13 (PHP).
-- **Architecture logicielle** : Architecture 3tier ,MVC .
-- **Frontend & Vues** : Gabarits Blade responsives, HTML5, CSS3, JavaScript ,Alpinejs,Tailwaind ,Preline .
-- **Base de données** : MySQL.
-- **Modélisation** : Diagramme de contexte et cas d'utilisation avec Mermaid.
-- **Gestion de versions & Outils** : Git et GitHub CLI (`gh`).
-- **Intelligence Artificielle & Automatisation** : Agent Antigravity (Skills natifs et règles Always-On) Github(Skills natifs et règles Always-On).
-- **Documentation et Présentations** : Markdown standard et Marp.
-- **Sécurite** : autorisation alpine,authentication laravel.
+### Unités d'apprentissage
+- **Domaine de compétence** : un groupe de compétences sur un thème.
+- **UA-Tuto** : une unité avec des tutoriels.
+- **UA-Lab** : une unité avec des exercices guidés.
+- **UA-tâche** : une unité avec les tâches du projet.
 
 ---
 
-## 4. Organisation des dossiers
-- [.agents/](./.agents/) : Configuration native de l'Agent IA (règles permanentes et skills outillés avec leurs missions).
-- [docs/](./docs/) : Documentation libre, recherches et veilles technologiques personnelles.
-- [flux-travail/](./flux-travail/) : Référentiel méthodologique et suivi des étapes de réalisation du projet.
-- [issues/](./issues/) : Gestion et suivi des tâches et user stories du projet.
-- [tutoriels/](./tutoriels/) : Restitution des tutoriels et ateliers pratiques organisés par domaine.
-- [presentations/](./presentations/) : Diaporamas Marp du projet et des restitutions de sprints.
-- [rapport/](./rapport/) : Rapport modulaire du projet, chapitres et script de compilation Node.js.
-- [sprints/](./sprints/) : Planification Scrum des sprints et suivi de la branche active.
+## 3. Outils et architecture
+- **PHP** : le langage du projet.
+- **Laravel** : le framework du projet.
+- **MySQL** : la base de données.
+- **Tailwind CSS** : les styles des pages.
+- **Preline UI** : des composants pour les pages.
+- **Alpine.js** : des actions dans les pages.
+- **PHPUnit** : les tests du projet.
+- **Architecture** : Laravel utilise MVC et des contrôleurs et services.
+- **Pages** : les pages utilisent Blade, HTML, CSS et JavaScript.
+- **Modèles** : les diagrammes sont faits avec Mermaid.
+- **Versions** : Git et GitHub CLI (`gh`).
+- **Documentation** : Markdown et Marp.
 
 ---
 
-## 5. Méthodologie de développement
-Le projet intègre les meilleures pratiques de l'ingénierie logicielle :
-- **Agile / Scrum** : Découpage par sprints, réunions quotidiennes et revues de sprint.
-- **Processus 2TUP** : Séparation claire entre la branche fonctionnelle et la branche technique.
-- **Design Thinking** : Conception centrée sur les besoins réels des utilisateurs.
-- **Modélisation UML** : Schémas de cas d'utilisation, diagrammes de classes et de séquences.
+## 4. Équipe
+- **Apprenant** : Oussama Ech-charef.
+- **Formateur et Product Owner** : ES-SARRAJ Fouad.
 
 ---
 
-## 6. Démarrage rapide
+## 5. Dossiers du projet
+- [.agents/](./.agents/) : les règles et les outils de l'agent IA.
+- [docs/](./docs/) : la documentation du projet.
+- [issues/](./issues/) : les tâches et les besoins du projet.
+- [src/](./src/) : le code de l'application.
+- [tutoriels/](./tutoriels/) : les tutoriels et les exercices.
+- [presentations/](./presentations/) : les présentations du projet.
+- [rapport/](./rapport/) : le rapport du projet.
+- [scrum/](./scrum/) : les documents Scrum.
+- [sprints/](./sprints/) : le plan des sprints.
 
-### Prérequis
-- Git installé sur votre machine.
-- GitHub CLI (`gh`) configuré et authentifié.
+---
 
-### Cloner le projet
+## 6. Méthode de travail
+- **Scrum** : le travail est organisé en sprints.
+- **2TUP** : le projet avance par étapes.
+- **Design Thinking** : l'équipe pense aux besoins des utilisateurs.
+- **UML** : les diagrammes montrent le projet.
+
+---
+
+## 7. Démarrage rapide
+
+### Besoins
+- Git doit être installé.
+- GitHub CLI (`gh`) doit être installé et connecté à GitHub.
+
+### Copier le projet
 ```bash
 git clone https://github.com/Oussama-Ech-charef/blog-des-laureats.git
 cd blog-des-laureats
