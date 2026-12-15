@@ -1,30 +1,40 @@
 # Vision Produit — Blog des Lauréats
 
+**Projet :** Blog des Lauréats  
+**Établissement :** Solicode Tanger  
+**Référent pédagogique :** ESSARRAJ Fouad  
+**Product Owner :** Groupe 1
+
 ## 1. Point de Vue (POV)
 
-| Profil | Besoin | Problème actuel |
+| Profil | Besoin | Problème à résoudre |
 |---|---|---|
-| **Apprenants** | Découvrir des parcours et des expériences professionnelles proches de leur formation. | Les conseils et exemples des anciens apprenants sont difficiles à retrouver au même endroit. |
-| **Lauréats diplômés** | Partager leur parcours, leurs réalisations et leurs conseils avec la communauté. | Ils manquent d'un espace simple et visible pour raconter leur expérience. |
-| **Équipe pédagogique** | Valoriser les réussites des lauréats et suivre la qualité des publications. | Les témoignages sont dispersés et leur validation éditoriale est difficile à organiser. |
+| **Apprenants** | Lire les expériences, les projets et les conseils des anciens apprenants. | Ces informations sont dans plusieurs endroits et sont difficiles à trouver. |
+| **Lauréats diplômés** | Partager leurs parcours, leurs projets et leurs conseils professionnels. | Ils n'ont pas un espace commun pour partager leurs expériences. |
+| **Équipe pédagogique et administrateurs** | Gérer les publications et vérifier les articles. | Il est difficile de suivre les articles et de contrôler leur qualité sans un outil commun. |
 
 ## 2. Vision Produit (Product Goal)
 
-**Pour les apprenants, les lauréats diplômés et l'équipe pédagogique de Solicode, qui veulent partager, découvrir et valoriser des expériences professionnelles, le Blog des Lauréats est une plateforme web qui centralise des articles et des profils de lauréats, afin de transmettre des expériences utiles, renforcer les liens entre promotions et rendre visibles les parcours professionnels.**
+Pour les apprenants qui veulent découvrir les expériences des anciens apprenants, les lauréats qui souhaitent partager leurs projets et leurs conseils, et l'équipe pédagogique qui veut gérer les publications, le Blog des Lauréats est un site web responsive qui rassemble les articles et les profils des lauréats.
+
+Il facilite le partage d'expérience, la découverte des parcours et la gestion des publications.
 
 ## 3. Piliers du projet
 
-- **Partage d'expérience :** publier des témoignages, des conseils et des réalisations professionnelles utiles aux apprenants.
-- **Profils d'auteurs :** présenter les lauréats, leur parcours et leurs articles.
-- **Qualité éditoriale :** permettre le suivi des articles avec les statuts **brouillon**, **en attente**, **publié** et **archivé** ; seules les publications validées sont accessibles au public.
-- **Simplicité :** faciliter la lecture, la recherche et la contribution depuis une interface responsive et facile à utiliser.
+- **Partage d'expérience :** permettre aux lauréats de partager leurs expériences, leurs projets et leurs conseils professionnels.
+
+- **Profils auteurs :** permettre aux visiteurs de découvrir les profils et les parcours des lauréats.
+
+- **Qualité éditoriale :** vérifier les articles et gérer leurs statuts : Brouillon, En attente, Publié et Archivé.
+
+- **Simplicité :** proposer un site responsive, facile à utiliser et accessible sur ordinateur et téléphone. Protéger les données personnelles et les accès des utilisateurs.
 
 ## 4. Objectifs chiffrés
 
-Pour la première version, nous visons les objectifs suivants :
+La note de cadrage ne fixe pas encore de nombres précis. Les objectifs suivants sont des propositions à valider avec le Product Owner pour le MVP :
 
 - Publier au moins **10 articles** de lauréats.
-- Créer des profils pour au moins **5 lauréats contributeurs**.
-- Afficher les pages principales en **moins de 3 secondes** dans les conditions normales d'utilisation.
+- Présenter les profils d'au moins **5 lauréats contributeurs**.
+- Charger les pages principales en **moins de 3 secondes**, dans des conditions normales d'utilisation.
 
-Ces objectifs sont des cibles initiales à confirmer avec le Product Owner. Ils sont cohérents avec le cadrage : la plateforme permet la consultation des articles et profils, la contribution des lauréats et la modération des publications.
+La validation du MVP utilisera aussi les tests et les critères de validation définis dans le Product Backlog.
