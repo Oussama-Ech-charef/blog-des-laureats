@@ -1,67 +1,119 @@
-# Sprint 0 — Préparation du Blog des Lauréats
+# Sprint 0 — Cadrage et Maquette de la Page d'Accueil
 
 **Projet :** Blog des Lauréats  
 **Sprint :** Sprint 0 — Préparation et conception  
 **Product Owner :** Groupe 1  
-**Statut de la fiche :** Proposition à valider avec le formateur (Product Owner)
+**Durée prévue :** 10 jours ouvrés  
+**Date de début :**  
+**Date de fin :**
 
 ## 1. Objectif du Sprint
 
-Préparer les bases du Blog des Lauréats afin que l'équipe puisse démarrer le développement dans de bonnes conditions : organiser le projet et son environnement, clarifier les utilisateurs et les fonctionnalités prioritaires, concevoir une maquette de la page d'accueil et vérifier qu'une application Laravel peut fonctionner avec MySQL.
+Préparer le projet Blog des Lauréats avant le développement des fonctionnalités.
+
+L'équipe doit :
+- Comprendre les besoins des utilisateurs.
+- Choisir les premières fonctionnalités.
+- Préparer la documentation du projet.
+- Créer la maquette de la page d'accueil.
+- Installer Laravel et préparer MySQL.
+- Tester le fonctionnement de l'application.
 
 ## 2. Travail à réaliser
 
 ### A. Préparation du projet
 
-- Vérifier l'accès au dépôt Git et son organisation.
-- Rassembler les documents de référence du projet : note de cadrage, Vision Produit et Product Backlog initial.
-- Vérifier que les outils de développement nécessaires sont disponibles et documenter leur installation ou leur configuration.
+- Créer le dépôt Git et organiser les dossiers.
+- Préparer le fichier README.md.
+- Rassembler les documents du projet : Note de Cadrage, Vision Produit et Product Backlog.
+- Vérifier les outils de développement nécessaires.
 
-**Résultat attendu :** dépôt accessible et documents de référence identifiés.
+**Résultat attendu :** le dépôt Git est prêt et les documents sont disponibles.
 
-### B. Étude des utilisateurs et préparation des fonctionnalités
+### B. Étude des utilisateurs et des fonctionnalités
 
-- Revoir les besoins des apprenants, des lauréats contributeurs et des administrateurs avec le Product Owner.
+- Identifier les trois profils : apprenants, lauréats et équipe pédagogique.
+- Comprendre leurs besoins.
 - Relire les Epics et les User Stories du Product Backlog.
-- Clarifier les questions prioritaires pour le premier développement : consultation d'un article, affichage des articles sur l'accueil et accès des contributeurs.
+- Choisir les premières fonctionnalités à développer : lire un article, voir les derniers articles et gérer les accès des lauréats.
 
-**Résultat attendu :** utilisateurs cibles et premières fonctionnalités compris ; questions non résolues consignées pour le Product Owner.
+**Résultat attendu :** les utilisateurs et les premières fonctionnalités sont bien compris.
 
-### C. Maquette de la page d'accueil
+### C. Conception de la page d'accueil
 
-- Dessiner une maquette simple de la page d'accueil du Blog des Lauréats.
-- Montrer au minimum le titre du site, une courte présentation et une liste ou sélection des derniers articles.
-- Prévoir une navigation claire et une mise en page utilisable sur ordinateur et téléphone.
-- Faire relire la maquette par le Product Owner et noter ses retours.
+- Préparer le User Flow de la page d'accueil.
+- Créer un UI Kit avec les couleurs, les boutons et les éléments visuels.
+- Créer une maquette simple de la page d'accueil.
+- Ajouter le titre du site, une présentation et les derniers articles.
+- Préparer une version pour ordinateur et téléphone.
+- Présenter la maquette au Product Owner et noter ses remarques.
 
-**Résultat attendu :** maquette enregistrée dans le dépôt et retours de validation consignés.
+**Résultat attendu :** la maquette est prête et les remarques du Product Owner sont notées.
 
-### D. Environnement Laravel et MySQL
+### D. Préparation technique : Laravel et MySQL
 
-- Installer ou initialiser l'environnement Laravel du projet.
-- Configurer la connexion à une base MySQL de développement.
-- Démarrer l'application localement et vérifier qu'elle répond.
-- Lancer le test automatique fourni par le projet ou ajouter un test initial simple, puis consigner son résultat.
+- Installer Laravel dans le projet.
+- Configurer la connexion à MySQL.
+- Créer et préparer la base de données.
+- Lancer l'application sur l'ordinateur.
+- Créer une première page de test `/hello`.
+- Créer et lancer un test automatique avec PHPUnit.
 
-**Résultat attendu :** application Laravel démarrable localement, connexion MySQL vérifiée et résultat du test documenté.
+**Résultat attendu :** Laravel fonctionne, MySQL est connecté et le premier test automatique réussit.
 
-## 3. Definition of Done du Sprint 0
+## 3. Productions attendues
 
-Le Sprint 0 est terminé lorsque les éléments suivants sont vérifiables :
+### Documentation
 
-- [ ] Le dépôt Git du projet est accessible et les documents de cadrage sont disponibles ou liés.
-- [ ] Les trois profils cibles et les premières fonctionnalités sont revus avec le Product Owner ; les questions ouvertes sont notées.
-- [ ] La maquette de la page d'accueil est enregistrée dans le dépôt et comporte une présentation du Blog ainsi qu'une sélection d'articles.
-- [ ] L'environnement Laravel se lance localement sans erreur bloquante.
-- [ ] L'application peut se connecter à la base MySQL de développement.
-- [ ] Un test automatique initial est exécuté et son résultat est consigné (réussite ou problème à traiter identifié).
-- [ ] Les retours du Product Owner sur la maquette et les priorités sont consignés.
+- Fiche du Sprint 0 : `sprints/sprint-0.md`.
+- Note de Cadrage.
+- Vision Produit.
+- Personas et Product Backlog.
+- User Flow et UI Kit.
+- Maquette de la page d'accueil.
 
-## 4. Validation du Sprint
+### Application
 
-Cette fiche décrit le plan proposé pour le Sprint 0. Le formateur, en tant que Product Owner, doit confirmer l'objectif, les tâches et les critères de fin avant que la fiche soit considérée comme validée.
+- Projet Laravel installé.
+- Base de données MySQL connectée.
+- Première page `/hello` fonctionnelle.
+- Test automatique réussi.
 
-| Validation | Nom / date / commentaire |
+## 4. Definition of Done (DoD)
+
+Le Sprint 0 est terminé lorsque :
+
+- [ ] Le dépôt Git est créé et organisé.
+- [ ] Les documents du projet sont disponibles.
+- [ ] Les trois profils des utilisateurs sont identifiés.
+- [ ] Les premières fonctionnalités sont définies.
+- [ ] Le User Flow et le UI Kit sont préparés.
+- [ ] La maquette de la page d'accueil est terminée.
+- [ ] La maquette fonctionne sur ordinateur et téléphone.
+- [ ] Laravel est installé et fonctionne sans erreur.
+- [ ] La connexion à MySQL fonctionne.
+- [ ] La première page `/hello` fonctionne.
+- [ ] Le test automatique réussit.
+- [ ] Les remarques du Product Owner sont enregistrées.
+
+## 5. Validation du Sprint
+
+La fiche présente le travail prévu pour le Sprint 0.
+
+Le formateur, avec le rôle de Product Owner, vérifie l'objectif, les tâches et les critères de validation.
+
+La fiche doit être validée avant le début du travail.
+
+| Validation | Nom / Date / Commentaire |
 |---|---|
-| Product Owner / formateur | À compléter lors de la validation |
-| Équipe projet | À compléter lors du Sprint Planning |
+| Product Owner / Formateur | À compléter |
+| Équipe projet | À compléter |
+
+## 6. Bilan
+
+À remplir à la fin du Sprint 0.
+
+- **Travail réalisé :**
+- **Travail restant :**
+- **Difficultés rencontrées :**
+- **Solutions proposées :**
