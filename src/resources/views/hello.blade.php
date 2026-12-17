@@ -17,20 +17,18 @@
                     Blog des Lauréats — Hello World
                 </h1>
                 <p class="mt-1 text-sm text-slate-600">
-                    Vérification de la pile PHP {{ $phpVersion }}, Laravel 13 et Tailwind CSS.
+                    Vérification de la pile PHP {{ $phpVersion }}, Laravel {{ $laravelVersion }} et Tailwind CSS.
                 </p>
             </div>
-
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
-                    <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Runtime PHP</p>
+                <article class="p-4 rounded-xl border border-slate-200 bg-slate-50">
+                    <h2 class="text-xs font-semibold uppercase tracking-wide text-slate-500">Runtime PHP</h2>
                     <p class="mt-1 text-lg font-bold text-slate-900">PHP {{ $phpVersion }}</p>
-                </div>
-
-                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
-                    <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Framework</p>
+                </article>
+                <article class="p-4 rounded-xl border border-slate-200 bg-slate-50">
+                    <h2 class="text-xs font-semibold uppercase tracking-wide text-slate-500">Framework</h2>
                     <p class="mt-1 text-lg font-bold text-slate-900">Laravel {{ $laravelVersion }}</p>
-                </div>
+                </article>
             </div>
         </div>
     </main>
