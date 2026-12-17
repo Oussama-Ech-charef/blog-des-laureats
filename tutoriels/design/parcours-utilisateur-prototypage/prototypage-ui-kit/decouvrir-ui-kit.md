@@ -7,7 +7,11 @@
 
 ## 1. Objectif
 
-Définir les couleurs, les textes et les composants de base pour garder une interface cohérente et responsive.
+Le UI Kit permet de garder le même design dans toutes les pages.
+
+Il définit les couleurs, les textes et les composants du site.
+
+Le design doit fonctionner sur mobile et ordinateur.
 
 ## 2. Couleurs et typographie
 
@@ -19,44 +23,60 @@ Définir les couleurs, les textes et les composants de base pour garder une inte
 | Fond des cartes | `bg-white` |
 | Texte principal | `text-slate-900` |
 | Texte secondaire | `text-slate-600` |
-| Titre de page | `text-3xl font-bold` |
+| Grand titre | `text-3xl font-bold` |
 | Titre de carte | `text-xl font-semibold` |
 | Texte normal | `text-base` |
 | Petit texte | `text-sm` |
-| Bordures et ombres | `rounded-sm shadow-sm` |
+| Coins arrondis | `rounded-lg` |
+| Ombre légère | `shadow-sm` |
 
-## 3. Composants principaux
+## 3. Les 4 composants principaux
 
-### Header — barre de navigation
-- **Rôle :** afficher le logo et les liens de navigation.
-- **Classes :** `bg-white shadow-sm mx-auto max-w-7xl px-4`.
-- **Mobile :** logo et menu déroulant.
-- **Desktop :** logo et navigation horizontale.
+### A. Header — Barre de navigation
 
-### Hero — zone d’accueil
-- **Rôle :** présenter la billetterie et permettre la recherche d'événements.
+- **Rôle :** afficher le logo et les liens du site.
+- **Classes :** `bg-white shadow-sm flex items-center justify-between mx-auto max-w-7xl px-4`.
+- **Mobile :** afficher le logo et un bouton menu.
+- **Desktop :** afficher le logo et les liens horizontaux.
+
+### B. Hero Section — Zone d’accueil
+
+- **Rôle :** présenter le site et rechercher des événements.
 - **Classes :** `bg-indigo-600 text-white px-4 py-12 text-center`.
-- **Mobile :** titre `text-3xl` et recherche verticale.
-- **Desktop :** titre `text-4xl` et contenu centré dans `max-w-3xl`.
+- **Mobile :** afficher un titre `text-3xl` et une recherche verticale.
+- **Desktop :** afficher un titre `md:text-4xl` et une recherche horizontale.
 
-### Carte d’événement
-- **Rôle :** afficher le titre, la date, le lieu et le prix.
+### C. Card — Carte d’événement
+
+- **Rôle :** afficher le titre, la date, le lieu et le prix d'un événement.
 - **Classes :** `bg-white rounded-lg shadow-sm overflow-hidden p-4`.
-- **Mobile :** une colonne avec un bouton facile à toucher.
-- **Desktop :** grille `grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3`.
+- **Mobile :** afficher une carte par ligne avec un bouton facile à utiliser.
+- **Desktop :** afficher plusieurs cartes avec une grille :
+  `grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3`.
 
-### Footer — pied de page
+### D. Footer — Pied de page
+
 - **Rôle :** afficher les liens utiles et les informations de contact.
 - **Classes :** `bg-slate-900 text-white px-4 py-8`.
-- **Mobile :** informations verticales.
-- **Desktop :** informations réparties en plusieurs colonnes.
+- **Mobile :** afficher les informations en une colonne.
+- **Desktop :** afficher les informations en trois colonnes :
+  `grid grid-cols-1 gap-6 md:grid-cols-3`.
 
-### Utilisation de Preline UI
+## 4. Utilisation de Preline UI
 
-Preline UI propose des composants prêts à l'emploi basés sur Tailwind CSS, comme Navbar et les menus. Ils peuvent être personnalisés selon notre UI Kit.
+Preline UI propose des composants prêts à utiliser avec Tailwind CSS.
 
-## 4. Vérification
+Exemples :
+- Navbar : barre de navigation.
+- Dropdown : menu déroulant.
+- Card : carte d'information.
 
-- Les couleurs et les tailles de texte sont définies avec Tailwind CSS.
-- Les 4 composants sont décrits pour mobile et desktop.
-- Le design respecte le parcours utilisateur défini dans le User Flow.
+Nous pouvons modifier ces composants selon le design de notre projet.
+
+## 5. Vérification
+
+- Les couleurs et les textes sont définis avec Tailwind CSS.
+- Les 4 composants sont expliqués.
+- Le design fonctionne sur mobile et ordinateur.
+- Le design respecte le User Flow du projet.
+- Le fichier est enregistré sur la branche `sprint0`.
