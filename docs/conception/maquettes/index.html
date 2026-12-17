@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8fafc">
+  <meta name="theme-color" content="#faf9f7">
   <title>Blog des Lauréats — Maquette de la page d’accueil</title>
   <meta name="description" content="Maquette interactive du Blog des Lauréats de Solicode Tanger.">
   <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 
   <!-- UI polish adapted from unslop by Damir Sokolovsky, CC BY 4.0: https://heydamir.design/unslop -->
 
@@ -16,14 +19,41 @@
     tailwind.config = {
       theme: {
         extend: {
+          fontFamily: {
+            sans: ['Instrument Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Newsreader', 'Georgia', 'serif']
+          },
           colors: {
             brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-              900: '#312e81'
+              50: '#faf4f1',
+              100: '#f4e7e1',
+              500: '#b45f43',
+              600: '#9c4a32',
+              700: '#783824',
+              900: '#44251b'
+            },
+            indigo: {
+              50: '#faf4f1',
+              100: '#f4e7e1',
+              400: '#b45f43',
+              500: '#a65338',
+              600: '#9c4a32',
+              700: '#783824',
+              800: '#5f3021',
+              900: '#44251b'
+            },
+            slate: {
+              50: '#faf9f7',
+              100: '#f4f1ec',
+              200: '#e8e3da',
+              300: '#d8d1c5',
+              400: '#aaa193',
+              500: '#807769',
+              600: '#635c51',
+              700: '#4b463d',
+              800: '#302d27',
+              900: '#23211d',
+              950: '#171512'
             }
           }
         }
@@ -59,7 +89,7 @@
             title: 'Réussir son premier entretien technique',
             category: 'career',
             categoryLabel: 'Conseils Carrière',
-            categoryClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Quelques repères concrets pour présenter ses projets, expliquer ses choix et aborder sereinement les questions techniques.',
             author: 'Sara Benjelloun',
             initials: 'SB',
@@ -73,7 +103,7 @@
             title: 'Séparer le contrôleur et le service dans Laravel',
             category: 'laravel',
             categoryLabel: 'Tutoriels Laravel',
-            categoryClass: 'bg-amber-50 text-amber-800 border-amber-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Une introduction à la séparation des responsabilités pour garder des contrôleurs simples et une logique métier plus facile à faire évoluer.',
             author: 'Yassine Chami',
             initials: 'YC',
@@ -87,7 +117,7 @@
             title: 'Mes premiers mois dans une équipe de développement',
             category: 'insertion',
             categoryLabel: 'Insertion Professionnelle',
-            categoryClass: 'bg-sky-50 text-sky-800 border-sky-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Retour d’expérience sur la découverte d’un nouveau projet, les échanges avec l’équipe et l’apprentissage au quotidien.',
             author: 'Mehdi Idrissi',
             initials: 'MI',
@@ -101,7 +131,7 @@
             title: 'Comprendre les rôles et permissions d’une application',
             category: 'architecture',
             categoryLabel: 'Architecture & Bonnes Pratiques',
-            categoryClass: 'bg-violet-50 text-violet-800 border-violet-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Comment réfléchir aux responsabilités des utilisateurs avant de répartir les accès entre les pages et les actions.',
             author: 'Salma El Fassi',
             initials: 'SE',
@@ -115,7 +145,7 @@
             title: 'Préparer une présentation de projet claire',
             category: 'career',
             categoryLabel: 'Conseils Carrière',
-            categoryClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Présenter le besoin, montrer une fonctionnalité utile et expliquer les décisions techniques sans noyer son public dans les détails.',
             author: 'Sara Benjelloun',
             initials: 'SB',
@@ -129,7 +159,7 @@
             title: 'Ajouter une recherche simple avec Alpine.js',
             category: 'laravel',
             categoryLabel: 'Tutoriels Laravel',
-            categoryClass: 'bg-amber-50 text-amber-800 border-amber-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Utiliser un état local pour mettre à jour une liste de résultats au fil de la saisie dans une interface légère.',
             author: 'Omar Tazi',
             initials: 'OT',
@@ -143,7 +173,7 @@
             title: 'Bien démarrer une nouvelle mission en équipe',
             category: 'insertion',
             categoryLabel: 'Insertion Professionnelle',
-            categoryClass: 'bg-sky-50 text-sky-800 border-sky-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Des habitudes simples pour comprendre les objectifs, demander du contexte et organiser sa première semaine.',
             author: 'Mehdi Idrissi',
             initials: 'MI',
@@ -157,7 +187,7 @@
             title: 'Faire évoluer une application sans tout mélanger',
             category: 'architecture',
             categoryLabel: 'Architecture & Bonnes Pratiques',
-            categoryClass: 'bg-violet-50 text-violet-800 border-violet-200',
+            categoryClass: 'bg-slate-100 text-slate-700 border-slate-200',
             excerpt: 'Quelques principes de séparation et de nommage pour faciliter la lecture du code quand le projet grandit.',
             author: 'Salma El Fassi',
             initials: 'SE',
@@ -226,7 +256,7 @@
   <header class="sticky top-0 z-40 border-b border-slate-200 bg-white">
     <div class="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
       <a href="#accueil" class="flex shrink-0 items-center gap-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500" aria-label="Blog des Lauréats, accueil">
-        <span class="flex size-10 items-center justify-center rounded-xl bg-indigo-600 text-sm font-semibold text-white">BL</span>
+        <span class="flex size-10 items-center justify-center rounded-lg bg-indigo-600 text-sm font-semibold text-white">BL</span>
         <span>
           <span class="block text-sm font-semibold text-slate-900 sm:text-base">Blog des Lauréats</span>
           <span class="hidden text-xs text-slate-500 sm:block">Solicode Tanger</span>
@@ -279,14 +309,14 @@
     <section id="accueil" class="border-b border-slate-200 bg-white">
       <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:px-8 lg:py-24">
         <div>
-          <h1 class="max-w-3xl text-4xl font-medium leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
+          <h1 class="max-w-3xl font-display text-4xl font-normal leading-[1.05] tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
             Les expériences de Solicode, <span class="text-indigo-700">racontées par les lauréats</span>
           </h1>
           <p class="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
             Des parcours, des projets et des conseils professionnels pour apprendre de celles et ceux qui sont passés par Solicode.
           </p>
           <div class="mt-8 flex flex-wrap items-center gap-3">
-            <a href="#articles" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2">
+            <a href="#articles" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2">
               Explorer les articles
               <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </a>
@@ -320,7 +350,7 @@
             <div class="space-y-2 py-3">
               <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
                 <div class="flex items-center justify-between gap-3">
-                  <span class="inline-flex rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-800">Conseils Carrière</span>
+                  <span class="inline-flex rounded-md border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Conseils Carrière</span>
                   <span class="text-xs text-slate-400">6 min</span>
                 </div>
                 <p class="mt-4 font-semibold leading-snug text-slate-900">Réussir son premier entretien technique</p>
@@ -333,11 +363,11 @@
               </div>
               <div class="grid grid-cols-2 gap-2">
                 <div class="rounded-lg border border-slate-200 bg-white p-3">
-                  <span class="inline-flex rounded-full border border-amber-200 bg-amber-50 px-2 py-1 text-xs font-medium text-amber-800">Tutoriels Laravel</span>
+                  <span class="inline-flex rounded-md border border-slate-200 bg-slate-100 px-2 py-1 text-xs font-medium text-slate-700">Tutoriels Laravel</span>
                   <p class="mt-3 text-sm font-semibold leading-5 text-slate-800">Du code clair, étape par étape</p>
                 </div>
                 <div class="rounded-lg border border-slate-200 bg-white p-3">
-                  <span class="inline-flex rounded-full border border-violet-200 bg-violet-50 px-2 py-1 text-xs font-medium text-violet-800">Bonnes pratiques</span>
+                  <span class="inline-flex rounded-md border border-slate-200 bg-slate-100 px-2 py-1 text-xs font-medium text-slate-700">Bonnes pratiques</span>
                   <p class="mt-3 text-sm font-semibold leading-5 text-slate-800">Des idées pour mieux construire</p>
                 </div>
               </div>
@@ -354,7 +384,7 @@
       <div class="flex flex-col gap-6 border-b border-slate-200 pb-6 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <p class="text-sm font-medium text-indigo-700">À découvrir</p>
-          <h2 class="mt-2 text-2xl font-medium text-slate-950 sm:text-3xl">Des idées venues du terrain</h2>
+          <h2 class="mt-2 font-display text-3xl font-normal text-slate-950 sm:text-4xl">Des idées venues du terrain</h2>
           <p class="mt-2 max-w-xl text-sm leading-6 text-slate-600">Parcourez les articles ou choisissez une thématique pour trouver ce qui vous intéresse.</p>
         </div>
         <p class="text-sm text-slate-500" aria-live="polite">
@@ -366,7 +396,7 @@
       <div class="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div class="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2" role="group" aria-label="Filtrer les articles par catégorie">
           <template x-for="category in categories" :key="category.id">
-            <button type="button" @click="chooseCategory(category.id)" :aria-pressed="(activeCategory === category.id).toString()" :class="activeCategory === category.id ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-100'" class="inline-flex min-h-10 shrink-0 items-center rounded-full border px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2" x-text="category.label"></button>
+            <button type="button" @click="chooseCategory(category.id)" :aria-pressed="(activeCategory === category.id).toString()" :class="activeCategory === category.id ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-100'" class="inline-flex min-h-10 shrink-0 items-center rounded-lg border px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2" x-text="category.label"></button>
           </template>
         </div>
         <label class="relative block w-full sm:max-w-xs">
@@ -384,7 +414,7 @@
           <article>
             <button type="button" @click="openArticle(article)" class="group flex h-full w-full flex-col rounded-xl border border-slate-200 bg-white p-5 text-left transition-[border-color,background-color] duration-150 hover:border-slate-300 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 sm:p-6" :aria-label="`Lire ${article.title}`" aria-haspopup="dialog">
               <span class="flex w-full items-center justify-between gap-3">
-                <span class="inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium" :class="article.categoryClass" x-text="article.categoryLabel"></span>
+                <span class="inline-flex items-center rounded-md border px-3 py-1 text-xs font-medium" :class="article.categoryClass" x-text="article.categoryLabel"></span>
                 <span class="shrink-0 text-xs font-medium text-slate-500" x-text="`${article.readTime} de lecture`"></span>
               </span>
               <span class="mt-5 block text-lg font-medium leading-snug text-slate-900 transition-colors group-hover:text-indigo-700" x-text="article.title"></span>
@@ -432,7 +462,7 @@
       <div class="grid gap-10 border-b border-white/10 pb-10 sm:grid-cols-2 lg:grid-cols-4">
         <div class="sm:col-span-2 lg:col-span-2">
           <a href="#accueil" class="inline-flex items-center gap-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
-            <span class="flex size-10 items-center justify-center rounded-xl bg-indigo-600 text-sm font-semibold text-white">BL</span>
+            <span class="flex size-10 items-center justify-center rounded-lg bg-indigo-600 text-sm font-semibold text-white">BL</span>
             <span class="text-base font-semibold text-white">Blog des Lauréats</span>
           </a>
           <p class="mt-4 max-w-md text-sm leading-6 text-slate-400">Un espace pour partager les expériences, les projets et les conseils des lauréats de Solicode Tanger.</p>
@@ -471,7 +501,7 @@
 
       <template x-if="selectedArticle && modalMode === 'article'">
         <div class="pt-3 sm:pt-0">
-          <span class="inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium" :class="selectedArticle.categoryClass" x-text="selectedArticle.categoryLabel"></span>
+          <span class="inline-flex items-center rounded-md border px-3 py-1 text-xs font-medium" :class="selectedArticle.categoryClass" x-text="selectedArticle.categoryLabel"></span>
           <h2 id="modal-title" class="mt-5 max-w-xl pr-8 text-2xl font-medium leading-tight text-slate-950 sm:text-3xl" x-text="selectedArticle.title"></h2>
           <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-b border-slate-200 pb-5">
             <span class="flex items-center gap-2.5">
