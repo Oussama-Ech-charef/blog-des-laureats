@@ -8,7 +8,6 @@ class HelloWorldTest extends TestCase
 {
     public function test_hello_world_page_loads_successfully(): void
     {
-        config(['app.key' => str_repeat('a', 32)]);
         $this->withoutVite();
 
         $response = $this->get('/hello');
