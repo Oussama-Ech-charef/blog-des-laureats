@@ -1,37 +1,37 @@
-# Procès-verbal de Sprint Review 0 : Validation du cadrage et de la maquette
+# Revue du Sprint 0
 
-## 1. Fiche d'identification
+## 1. Informations
 
-- **Sprint évalué :** Sprint 0 — Cadrage, conception et maquette d'accueil.
-- **Date et modalité :** 2026-12-09 — Revue des livrables et démonstration de la maquette.
-- **Participants :** Product Owner (encadrement), Scrum Master et Lead Tech Réalisation N3.
-- **Objectif du Sprint :** valider le cadrage, la stack Laravel/MySQL, la page `/hello`, le backlog, l'UI Kit et la maquette d'accueil.
+- **Sprint :** Sprint 0 — préparation du projet et maquette d'accueil.
+- **Date :** 2026-12-09.
+- **Participants :** Product Owner, Scrum Master et Lead Tech.
+- **But :** montrer le travail et décider si l'équipe peut commencer le Sprint 1.
 
-## 2. Démonstration de la maquette
+## 2. Présentation de la maquette
 
-La démonstration s'appuie sur le [prototype de la page d'accueil](../docs/conception/maquettes/index.html) et le [parcours utilisateur](../docs/conception/user-flow.md).
+La maquette est une première image du site. Voici le [prototype](../docs/conception/maquettes/index.html) et le [parcours utilisateur](../docs/conception/user-flow.md).
 
-- **Navigation et présentation :** la proposition de valeur et les compteurs de la communauté sont visibles.
-- **Filtrage par catégorie :** les catégories et l'option « Tous » filtrent les articles sans recharger la page.
-- **Recherche :** les articles sont filtrés selon les mots saisis.
-- **Lecture rapide :** une modale présente l'article et peut être fermée.
-- **Affichage mobile (375 px) :** la grille passe à une colonne et le menu mobile peut être ouvert.
+- La page d'accueil et le menu s'affichent.
+- Le choix d'une catégorie change la liste des articles. Le bouton « Tous » montre tous les articles.
+- La recherche montre les articles qui correspondent aux mots écrits.
+- Un clic sur un article ouvre une fenêtre. On peut la fermer.
+- Sur un écran de 375 px, les articles sont sur une colonne et le menu du téléphone s'ouvre.
 
-**Résultat de la démonstration :** les cinq scénarios sont validés.
+**Résultat :** les cinq essais sont réussis.
 
-**Remarque du Product Owner :** l'espace public et l'espace contributeur sont distingués. Le Sprint 1 devra ajouter une page complète de lecture d'article et traiter le cas d'une page introuvable (404).
+**Remarque du Product Owner :** le site public et l'espace des auteurs sont séparés. Au Sprint 1, il faut créer une page pour lire un article et afficher une erreur 404 si l'article n'existe pas.
 
-## 3. Vérification des livrables et du socle technique
+## 3. Travail présenté
 
-- **Cadrage et stack :** [note de cadrage](../docs/cadrage/note-cadrage.md) et [stack technique](../docs/cadrage/stack-technique.md) — acceptés.
-- **Analyse et vision :** [carte d'empathie](../docs/analyse/empathie.md), [personas](../docs/analyse/personas.md) et [vision produit](../docs/produit/vision-produit.md) — acceptés.
-- **Backlog :** [Product Backlog](../scrum/product-backlog.md), avec les User Stories US-01 à US-12 priorisées — accepté.
-- **Conception :** [User Flow](../docs/conception/user-flow.md), [UI Kit](../docs/conception/ui-kit.md) et prototype — acceptés.
-- **Application :** la route `/hello` et son test Feature sont présents dans `src/`.
-- **Vérification technique effectuée le 2026-12-18 :** PHP 8.5.10, Laravel 13.48.0 et `php artisan test` — 3 tests réussis, 6 assertions.
+- **Projet et outils :** [note de cadrage](../docs/cadrage/note-cadrage.md) et [stack technique](../docs/cadrage/stack-technique.md) — acceptés.
+- **Utilisateurs et buts :** [carte d'empathie](../docs/analyse/empathie.md), [personas](../docs/analyse/personas.md) et [vision produit](../docs/produit/vision-produit.md) — acceptés.
+- **Liste des travaux :** [Product Backlog](../scrum/product-backlog.md), avec les histoires US-01 à US-12 — accepté.
+- **Design du site :** [parcours utilisateur](../docs/conception/user-flow.md), [guide de style](../docs/conception/ui-kit.md) et maquette — acceptés.
+- **Application :** la page `/hello` et son test sont dans `src/`.
+- **Tests vérifiés le 2026-12-18 :** PHP 8.5.10, Laravel 13.48.0. La commande `php artisan test` réussit : 3 tests, 6 vérifications.
 
 ## 4. Décision
 
-- **Décision du Product Owner : GO.**
-- Les livrables du Sprint 0 sont acceptés et l'équipe peut poursuivre avec le Sprint 1.
-- Le Sprint 1 portera notamment sur la consultation détaillée d'un article, l'architecture prévue et la gestion du cas 404.
+- **Décision : GO** (oui, on peut continuer).
+- Le Product Owner accepte le travail du Sprint 0.
+- Au Sprint 1, l'équipe va créer la page d'un article et gérer l'erreur 404.

@@ -1,47 +1,41 @@
-# Rétrospective de Sprint 0 : Cadrage, conception et maquette
+# Bilan du Sprint 0
 
-## 1. Fiche d'identification
+## 1. Informations
 
-- **Sprint évalué :** Sprint 0 — Cadrage, conception et maquette d'accueil.
+- **Sprint :** Sprint 0 — préparation du projet et maquette d'accueil.
 - **Date :** 2026-12-09.
 - **Participants :** Scrum Master, Lead Tech et équipe de développement.
-- **Cadre :** échange constructif pour améliorer la façon de travailler au Sprint 1.
+- **But :** voir ce qui a bien marché et préparer le Sprint 1.
 
-## 2. Bilan du Sprint
+## 2. Notre bilan
 
-### Ce qui a bien fonctionné
+### Ce qui a bien marché
 
-- La maquette HTML/Tailwind a permis de présenter le parcours avant le développement des fonctionnalités.
-- Les documents de cadrage, d'analyse, de conception et le backlog donnent une base commune à l'équipe.
-- La route `/hello` et les tests automatisés ont permis de vérifier le socle Laravel.
+- La maquette a montré le site avant la création des fonctions.
+- Les documents ont aidé l'équipe à comprendre le projet.
+- La page `/hello` et les tests ont vérifié que Laravel fonctionnait.
 
-### Ce qui a posé difficulté
+### Ce qui a été difficile
 
-- Certains documents demandaient un alignement de périmètre et de chemins relatifs.
-- La compacité et la cohérence des documents nécessitent une vérification régulière.
+- Certains documents avaient des liens ou des chemins à corriger.
+- Il fallait vérifier la longueur et le contenu des documents.
 
 ### Ce que nous avons appris
 
-- Vérifier les liens et les chemins dès la rédaction évite les corrections tardives.
-- Tester chaque fonctionnalité avant la revue facilite sa démonstration et sa validation.
-- Les critères d'acceptation doivent inclure les cas normaux et les erreurs, notamment la page 404.
+- Il faut vérifier les liens quand on écrit un document.
+- Il faut tester le travail avant de le montrer.
+- Il faut tester aussi les erreurs, comme un article qui n'existe pas.
 
-## 3. Actions d'amélioration pour le Sprint 1
+## 3. Nos actions pour le Sprint 1
 
-- **Action 1 — Vérifier les documents avant la revue.**  
-  **Responsable :** Lead Tech.  
-  **Mesure :** aucun lien cassé et aucun document Markdown de plus de 150 lignes à la Sprint Review 1.
+- **Action 1 — Vérifier les documents.** Responsable : Lead Tech. Résultat attendu : tous les liens fonctionnent et aucun document Markdown ne dépasse 150 lignes.
 
-- **Action 2 — Tester chaque User Story.**  
-  **Responsable :** équipe de développement.  
-  **Mesure :** les tests PHPUnit couvrent les cas nominaux et les erreurs prévues, dont la réponse 404 pour la lecture d'un article.
+- **Action 2 — Tester chaque fonction.** Responsable : équipe de développement. Résultat attendu : les tests vérifient les cas normaux et les erreurs, y compris la page 404.
 
-- **Action 3 — Vérifier l'incrément avant sa présentation.**  
-  **Responsable :** équipe de développement.  
-  **Mesure :** exécuter `php artisan test` et `npm run build` avant la Sprint Review 1 et conserver les résultats avec les livrables du sprint.
+- **Action 3 — Vérifier le site avant la présentation.** Responsable : équipe de développement. Résultat attendu : lancer `php artisan test` et `npm run build` avant la revue du Sprint 1.
 
-## 4. Règles d'équipe retenues
+## 4. Règles de l'équipe
 
-- Présenter les livrables terminés et noter les retours du Product Owner à chaque Sprint Review.
-- Lancer les tests PHPUnit et la compilation Vite avant de déclarer une User Story terminée.
-- Transformer chaque difficulté relevée en action concrète, avec un responsable et un critère de vérification.
+- Montrer le travail fini et noter les avis du Product Owner.
+- Lancer les deux commandes de test avant de dire qu'une fonction est terminée.
+- Pour chaque problème, choisir une action et une personne responsable.
