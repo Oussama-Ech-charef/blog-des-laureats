@@ -23,3 +23,4 @@ Ce dossier centralise la planification et le suivi des Sprints selon la méthodo
 ## 3. Contenu du dossier
 
 - [sprints.md](./sprints.md) : Fichier de suivi de la planification des sprints.
+- [sprint-1.md](./sprint-1.md) : Objectif, critères d’acceptation, Issues, commits prévus et Definition of Done du Sprint 1.
