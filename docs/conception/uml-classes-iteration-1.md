@@ -18,3 +18,5 @@ classDiagram
         +datetime published_at
     }
 ```
+
+Chaque attribut décrit une donnée de l’article : `id` est son identifiant, `title` son titre, `content` son contenu, `author_name` son auteur, `reading_time` son temps de lecture et `is_published` son état de publication. Le type (`int`, `string`, `boolean`, etc.) précise la nature de la valeur stockée.
